@@ -1,16 +1,30 @@
-# React + Vite
+# Password Manager 🔐
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive password management web application built with **React** and **Vite** to securely store, manage, and organize your credentials in one place.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Credential Management:** Easily add, view, edit, and delete saved website URLs, usernames, and passwords.
+- **One-Click Copy:** Quickly copy usernames or passwords to the clipboard with instant feedback.
+- **Password Visibility Toggle:** Show or hide stored passwords on demand for privacy.
+- **Persistent Storage:** Saves your credentials locally (or via backend/database integration) for quick access.
+- **Responsive UI:** Clean, intuitive interface designed for both desktop and mobile screens.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** [React](https://react.dev/)
+- **Build Tool:** [Vite](https://vitejs.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/) *(update if using plain CSS or another library)*
+- **Icons & Notifications:** Lucide React / React Toastify *(update with your installed packages)*
 
-## Expanding the ESLint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) (v18+ recommended) installed on your machine.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Harshpandeyp1/Password-Manager.git](https://github.com/Harshpandeyp1/Password-Manager.git)
